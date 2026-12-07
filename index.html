@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personajes de Rick y Morty</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Ejercicio frontend</h1>
+    <p>Base de datos de personajes</p>
+  </header>
+
+  <main class="contenedor">
+    <div class="barra-superior">
+      <button id="btn-todos" class="boton activo">Todos los personajes</button>
+      <button id="btn-favoritos" class="boton">Mis favoritos (<span id="contador-favs">0</span>)</button>
+    </div>
+
+    <p id="mensaje-estado" class="mensaje"></p>
+
+    <!-- Lista principal -->
+    <section id="seccion-todos">
+      <div id="lista-personajes" class="grid-personajes"></div>
+    </section>
+
+    <!-- Sección de favoritos -->
+    <section id="seccion-favoritos" class="oculto">
+      <h2>Mis favoritos</h2>
+      <div id="lista-favoritos" class="grid-personajes"></div>
+    </section>
+  </main>
+
+  <!-- Modal de detalles -->
+  <div id="modal-fondo" class="modal-fondo oculto">
+    <div class="modal-caja">
+      <button id="btn-cerrar-modal" class="btn-cerrar">CERRAR ✕</button>
+      <div id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

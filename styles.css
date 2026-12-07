@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+  color: #222;
+}
+
+.encabezado {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.encabezado p {
+  margin-top: 6px;
+  color: #555;
+  font-weight: bold;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+.barra-superior {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.boton {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.boton.activo {
+  background-color: #5b46f6;
+  color: #fff;
+  border-color: #5b46f6;
+}
+
+.oculto {
+  display: none;
+}
+
+.mensaje {
+  margin-bottom: 16px;
+  color: #555;
+}
+
+.grid-personajes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+  .grid-personajes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid-personajes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tarjeta {
+  background-color: #fff;
+  border: 1px solid #e2e4e8;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+}
+
+.tarjeta-pie {
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.tarjeta-nombre {
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-estrella {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #5b46f6;
+}
+
+/* Modal */
+.modal-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.modal-fondo.oculto {
+  display: none;
+}
+
+.modal-caja {
+  background-color: #fff;
+  padding: 16px 20px 24px;
+  border-radius: 10px;
+  max-width: 350px;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-cerrar {
+  float: right;
+  background-color: #ffe0e0;
+  color: #b30000;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.modal-caja img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  clear: both;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.modal-caja p {
+  margin: 6px 0;
+  font-size: 14px;
+}
